@@ -8,7 +8,7 @@ RUN bun install --frozen-lockfile
 
 COPY . .
 
-ENV NUXT_PUBLIC_SITE_URL=https://legalizujme.cz
+ENV NUXT_PUBLIC_SITE_URL=https://legalizujme.sflcz.org
 RUN bun run generate
 
 # Stage 2: Serve with nginx
